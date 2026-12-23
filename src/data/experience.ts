@@ -8,6 +8,13 @@ export type TimelineEntry = {
 
 export const experience: TimelineEntry[] = [
   {
+    period: "Dec 2026 to now",
+    title: "Full-Stack Engineering Intern (UI/UX and Product Design)",
+    org: "EndLoops, the technology arm of Alkazim Chartered Accountants, Dubai",
+    detail:
+      "A six-month remote internship, to May 2027. A full-stack role with a focus on frontend: revamping existing product screens, and building new features and websites.",
+  },
+  {
     period: "2025 to now",
     title: "Freelance developer",
     org: "Independent",

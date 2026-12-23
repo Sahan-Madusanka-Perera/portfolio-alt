@@ -9,8 +9,8 @@ export const site = {
     "Final-year Computer Science undergraduate. I build polished, well-tested web and mobile products in TypeScript, train vision models from scratch in Python, and run them reliably in the cloud.",
   location: "Piliyandala, Colombo, Sri Lanka",
   city: "Colombo, Sri Lanka",
-  availability: "Open to internships, Nov 2026 to May 2027",
-  availabilityDetail: "Internships or full-time, November 2026 to May 2027. Graduating June 2027.",
+  availability: "Full-stack engineering intern at EndLoops",
+  availabilityDetail: "Interning at EndLoops until May 2027. Graduating June 2027.",
 
   email: "sahanpereraperera@gmail.com",
   phone: "+94 76 946 5982",
@@ -29,7 +29,7 @@ export const site = {
   graduation: "June 2027",
 
   interests: ["football", "music", "games", "astronomy", "teaching"],
-  now: "Applying for internships, and building DBOps Lab and Seqlith.",
+  now: "Interning at EndLoops as a full-stack engineer with a focus on frontend, and building Seqlith.",
 } as const;
 
 export const navSections = [

@@ -65,7 +65,6 @@ export const metadata: Metadata = {
     "TypeScript",
     "Python",
     "Sri Lanka",
-    "internship",
   ],
   alternates: { canonical: "/" },
   openGraph: {

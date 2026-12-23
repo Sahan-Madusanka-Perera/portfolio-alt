@@ -37,7 +37,7 @@ export function AboutSection() {
                 </dd>
               </Reveal>
               <Reveal className="grid gap-2 py-6 sm:grid-cols-[140px_minmax(0,1fr)] sm:gap-8">
-                <dt className="text-[0.875rem] text-fg-2">Available</dt>
+                <dt className="text-[0.875rem] text-fg-2">Availability</dt>
                 <dd className="text-[1.0625rem] leading-[1.6]">{site.availabilityDetail}</dd>
               </Reveal>
               <Reveal className="grid gap-2 py-6 sm:grid-cols-[140px_minmax(0,1fr)] sm:gap-8">

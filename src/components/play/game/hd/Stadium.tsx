@@ -102,7 +102,7 @@ function crowdLayout(stands: Stand[]) {
 
 function makeAdTexture() {
   const face = getComputedStyle(document.documentElement).getPropertyValue("--font-inter-tight").trim() || "sans-serif";
-  const items = ["SAHAN PERERA", "ML ENGINEER", "FULL-STACK DEVELOPER", "OPEN TO INTERNSHIPS & FREELANCE", "COLOMBO · SRI LANKA"];
+  const items = ["SAHAN PERERA", "ML ENGINEER", "FULL-STACK DEVELOPER", "INTERN AT ENDLOOPS", "COLOMBO · SRI LANKA"];
   const height = 128;
   const gap = 96;
   const font = `700 78px ${face}`;

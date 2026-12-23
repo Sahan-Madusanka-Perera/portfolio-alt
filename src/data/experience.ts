@@ -8,6 +8,13 @@ export type TimelineEntry = {
 
 export const experience: TimelineEntry[] = [
   {
+    period: "Dec 2026 to now",
+    title: "Full-Stack Engineering Intern (UI/UX and Product Design)",
+    org: "EndLoops, the technology arm of Alkazim Chartered Accountants, Dubai",
+    detail:
+      "A six-month remote internship, to May 2027. A full-stack role with a focus on frontend: revamping existing product screens, and building new features and websites.",
+  },
+  {
     period: "2025 to now",
     title: "Freelance developer",
     org: "Independent",
@@ -16,7 +23,7 @@ export const experience: TimelineEntry[] = [
     links: [{ label: "zeuspower.lk", href: "https://zeuspower.lk" }],
   },
   {
-    period: "2025 to now",
+    period: "Nov 2026 to now",
     title: "Founder",
     org: "Seqlith",
     detail:
@@ -24,7 +31,7 @@ export const experience: TimelineEntry[] = [
     links: [{ label: "seqlith.com", href: "https://www.seqlith.com" }],
   },
   {
-    period: "Nov 2025 to now",
+    period: "Nov 2025 to Nov 2026",
     title: "Director, Media and Marketing",
     org: "J'pura Astronomy Club, USJ",
     detail:
